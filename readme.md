@@ -6,7 +6,7 @@ tags: []
 # AI Smart Glasses using ESP32-S3
 
 An advanced AI-powered wearable smart glasses system built using ESP32-S3 for real-time multilingual translation, speech recognition, OLED visualization, and intelligent voice interaction.
-
+![image](thumbnail.png)
 ---
 
 # Project Overview
